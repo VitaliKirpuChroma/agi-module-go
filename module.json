@@ -1,0 +1,12 @@
+{
+  "manifest": 1,
+  "id": "my-module",
+  "name": "My module",
+  "version": "0.1.0",
+  "description": "A custom module in Go (standard library only): tells the time and keeps notes.",
+  "author": "",
+  "license": "MIT",
+  "setup": [["go", "build", "-o", "bin/", "."]],
+  "run": ["bin/agimodule"],
+  "needs": ["go"]
+}

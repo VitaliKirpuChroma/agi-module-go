@@ -1,0 +1,10 @@
+# Build output, virtual environments (if you add Python helpers) and the
+# module's data when run by hand.
+bin/
+*.exe
+*.test
+
+.venv/
+venv/
+
+data/
