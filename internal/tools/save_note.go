@@ -26,7 +26,7 @@ func (*SaveNote) Description() string {
 func (*SaveNote) InputSchema() map[string]any {
 	return map[string]any{
 		"type":       "object",
-		"properties": map[string]any{"text": map[string]any{"type": "string"}},
+		"properties": map[string]any{"text": map[string]any{"type": "string", "description": "the note, one or two sentences"}},
 		"required":   []string{"text"},
 	}
 }

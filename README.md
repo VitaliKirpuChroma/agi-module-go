@@ -89,7 +89,7 @@ Settings the person fills in arrive as `AGI_SETTING_<KEY>`: add a field to
    func (*Weather) InputSchema() map[string]any {
    	return map[string]any{
    		"type":       "object",
-   		"properties": map[string]any{"city": map[string]any{"type": "string"}},
+   		"properties": map[string]any{"city": map[string]any{"type": "string", "description": "the city, like Helsinki"}},
    		"required":   []string{"city"},
    	}
    }
